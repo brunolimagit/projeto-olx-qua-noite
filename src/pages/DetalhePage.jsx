@@ -1,10 +1,7 @@
-export default function DetalhePage() {
-  const servicesItems = [
-    "Mobile development",
-    "UI/UX Design",
-    "web development",
-    "SEO",
-  ];
+
+import { Link } from "react-router-dom";
+
+export default function DetalhePage( {form=true, children}) {
 
   return (
     <main className="flex overflow-hidden">
@@ -25,6 +22,8 @@ export default function DetalhePage() {
               terminar.
             </p>
           </div>
+          {children}
+          {form &&(
           <form
             onSubmit={(e) => e.preventDefault()}
             className="space-y-5 mt-3 lg:pb-12"
@@ -71,11 +70,19 @@ export default function DetalhePage() {
                 className="w-full mt-2 px-3 py-2 text-gray-500 bg-transparent outline-none border focus:border-gray-800 shadow-sm rounded-lg"
               />
             </div>
+<div className="flex gap-2">
 
             <button className="w-full px-4 py-2 text-white font-medium bg-gray-800 hover:bg-gray-700 active:bg-gray-900 rounded-lg duration-150">
               Editar anúncio
             </button>
+            <Link to="/meus-anuncios" className="w-full px-4 py-2 text-black text-center border border-gray-800 font-medium  active:bg-gray-900 rounded-lg duration-150">
+             Voltar
+            </Link>
+  
+</div>
           </form>
+
+          )}
         </div>
       </div>
     </main>

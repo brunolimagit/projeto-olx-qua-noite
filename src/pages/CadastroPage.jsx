@@ -1,4 +1,5 @@
 import estadosDoBrasil from "../mock/estadosDoBrasil";
+import { Link } from "react-router-dom";
 
 export default function CadastroPage() {
   return (
@@ -59,7 +60,7 @@ export default function CadastroPage() {
             <img
               src="https://logodownload.org/wp-content/uploads/2016/10/olx-logo-13.png"
               width={150}
-              className="lg:hidden"
+              className="lg:hidden w-full "
             />
             <div className="mt-5 space-y-2">
               <h3 className="text-gray-800 text-2xl font-bold sm:text-3xl">
@@ -67,22 +68,17 @@ export default function CadastroPage() {
               </h3>
               <p className="">
                 Já tem uma conta?{" "}
-                <a
-                  href="javascript:void(0)"
+                <Link
+                  to="/login"
                   className="font-medium text-indigo-600 hover:text-indigo-500"
                 >
                   Faça login
-                </a>
+                </Link>
               </p>
             </div>
           </div>
-          <div className="relative">
-            <span className="block w-full h-px bg-gray-300"></span>
-            <p className="inline-block w-fit text-sm bg-white px-2 absolute -top-2 inset-x-0 mx-auto">
-              Ou continue com
-            </p>
-          </div>
-          <form onSubmit={(e) => e.preventDefault()} className="space-y-5">
+   
+          <form onSubmit={(e) => e.preventDefault()} >
             <div>
               <label className="font-medium">Nome</label>
               <input
@@ -139,7 +135,7 @@ export default function CadastroPage() {
                 className="w-full mt-2 px-3 py-2 text-gray-500 bg-transparent outline-none border focus:border-indigo-600 shadow-sm rounded-lg"
               />
             </div>
-            <button className="w-full px-4 py-2 text-white font-medium bg-indigo-600 hover:bg-indigo-500 active:bg-indigo-600 rounded-lg duration-150">
+            <button className="w-full px-4 py-2 text-white font-medium bg-indigo-600 hover:bg-indigo-500 active:bg-indigo-600 rounded-lg duration-150 mt-4">
               Criar conta
             </button>
           </form>

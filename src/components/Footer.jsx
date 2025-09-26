@@ -14,7 +14,7 @@ export default function Footer() {
 
       <div className="mt-8 items-center justify-between sm:flex">
         <div className="mt-4 sm:mt-0">
-          &copy; 2025 Todos os direitos reservados.
+          &copy; 2025 Todos os direitos reservados. Dev Bruno Lima
         </div>
         <div className="mt-6 sm:mt-0">
           <ul className="flex items-center space-x-4">
